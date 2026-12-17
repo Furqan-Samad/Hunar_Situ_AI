@@ -1,0 +1,6 @@
+@echo off
+echo Installing dependencies for HunarSetu AI...
+pip install -r requirements.txt
+echo Starting HunarSetu AI at http://127.0.0.1:8000 ...
+uvicorn app:app --reload
+pause
